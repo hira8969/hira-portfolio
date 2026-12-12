@@ -21,6 +21,7 @@ import {
 } from 'lucide-react';
 import { PROFILE } from './config';
 import HeroScene3D from './components/HeroScene3D';
+import WaveGrid3D from './components/WaveGrid3D';
 import TiltCard3D from './components/TiltCard3D';
 
 const MARQUEE_ITEMS = [
@@ -144,19 +145,19 @@ export default function App() {
   };
 
   return (
-    <div className="min-h-screen bg-[#06060B] text-slate-100 luxury-grid relative overflow-x-hidden">
-      {/* Ambient luxury top aura */}
+    <div className="min-h-screen bg-[#04070F] text-slate-100 luxury-grid relative overflow-x-hidden">
+      {/* Ambient Arctic Cyan-Emerald Top Glow */}
       <div
         aria-hidden="true"
-        className="pointer-events-none fixed inset-x-0 top-[-220px] h-[520px] bg-[radial-gradient(ellipse_at_top,rgba(124,92,255,0.22),rgba(232,198,125,0.06)_45%,transparent_75%)] z-0"
+        className="pointer-events-none fixed inset-x-0 top-[-240px] h-[520px] bg-[radial-gradient(ellipse_at_top,rgba(34,211,238,0.18),rgba(52,211,153,0.06)_45%,transparent_75%)] z-0"
       />
 
       {/* Floating Glass Pill Header */}
       <header className="sticky top-4 z-40 px-4">
-        <div className="max-w-5xl mx-auto rounded-2xl bg-[#0C0B16]/80 backdrop-blur-xl border border-white/10 shadow-[0_12px_40px_rgba(0,0,0,0.45)] px-4 sm:px-6 h-15 flex items-center justify-between">
+        <div className="max-w-5xl mx-auto rounded-2xl bg-[#080D1C]/85 backdrop-blur-xl border border-cyan-400/15 shadow-[0_12px_40px_rgba(0,0,0,0.5)] px-4 sm:px-6 h-15 flex items-center justify-between">
           <a href="#top" className="flex items-center gap-2.5 group">
-            <span className="w-8 h-8 rounded-xl bg-gradient-to-br from-[#7C5CFF] to-[#E8C67D] p-[1px] flex items-center justify-center">
-              <span className="w-full h-full rounded-[11px] bg-[#0C0B16] flex items-center justify-center text-xs font-extrabold text-[#E8C67D] group-hover:scale-105 transition-transform">
+            <span className="w-8 h-8 rounded-xl bg-gradient-to-br from-cyan-400 to-emerald-400 p-[1px] flex items-center justify-center">
+              <span className="w-full h-full rounded-[11px] bg-[#080D1C] flex items-center justify-center text-xs font-extrabold text-cyan-300 group-hover:scale-105 transition-transform">
                 HL
               </span>
             </span>
@@ -171,15 +172,15 @@ export default function App() {
           </a>
 
           <nav className="hidden md:flex items-center gap-7 text-xs font-medium text-slate-300">
-            <a href="#work" className="hover:text-[#E8C67D] transition-colors">Case Study</a>
-            <a href="#pricing" className="hover:text-[#E8C67D] transition-colors">Investment</a>
-            <a href="#process" className="hover:text-[#E8C67D] transition-colors">Process</a>
-            <a href="#contact" className="hover:text-[#E8C67D] transition-colors">Contact</a>
+            <a href="#work" className="hover:text-cyan-300 transition-colors">Case Study</a>
+            <a href="#pricing" className="hover:text-cyan-300 transition-colors">Packages</a>
+            <a href="#process" className="hover:text-cyan-300 transition-colors">Process</a>
+            <a href="#contact" className="hover:text-cyan-300 transition-colors">Contact</a>
           </nav>
 
           <a
             href="#contact"
-            className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-gradient-to-r from-[#7C5CFF] to-[#6341F5] hover:brightness-110 text-white text-xs font-semibold shadow-lg shadow-[#7C5CFF]/25 transition-all"
+            className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-gradient-to-r from-cyan-400 to-emerald-400 hover:brightness-110 text-slate-950 text-xs font-bold shadow-lg shadow-cyan-500/20 transition-all"
           >
             <span>Book Preview</span>
             <ArrowUpRight className="w-3.5 h-3.5" />
@@ -192,11 +193,11 @@ export default function App() {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-8 items-center">
           {/* Left Editorial Copy */}
           <div className="lg:col-span-7 space-y-6">
-            <div className="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-white/[0.04] border border-white/10 backdrop-blur text-xs">
+            <div className="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-slate-900/80 border border-cyan-400/20 backdrop-blur text-xs">
               <span className="w-2 h-2 rounded-full bg-emerald-400 shadow-[0_0_10px_#34d399]" />
               <span className="text-slate-200 font-medium">{PROFILE.availability}</span>
-              <span className="text-slate-500">·</span>
-              <span className="font-mono-code text-[11px] text-[#E8C67D]">2026 SLOTS OPEN</span>
+              <span className="text-slate-600">·</span>
+              <span className="font-mono-code text-[11px] text-cyan-300">2026 SLOTS OPEN</span>
             </div>
 
             <h1 className="text-4xl sm:text-5xl lg:text-[58px] font-bold tracking-tight leading-[1.06] text-white">
@@ -205,7 +206,7 @@ export default function App() {
               that close clients on sight.
             </h1>
 
-            <p className="text-base sm:text-lg text-slate-300/90 leading-relaxed max-w-xl">
+            <p className="text-base sm:text-lg text-slate-300 leading-relaxed max-w-xl">
               I&apos;m <strong className="text-white">{PROFILE.name}</strong> — a Full-Stack MERN
               Developer crafting bespoke business platforms, interactive tax/ROI calculators, and
               cloud-deployed web products for founders &amp; advisory firms.
@@ -214,7 +215,7 @@ export default function App() {
             <div className="flex flex-wrap items-center gap-3.5 pt-2">
               <a
                 href="#contact"
-                className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-gradient-to-r from-[#E8C67D] to-[#D4A653] hover:brightness-105 text-[#090812] text-sm font-bold shadow-[0_10px_30px_rgba(232,198,125,0.2)] transition-all"
+                className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-gradient-to-r from-cyan-400 to-emerald-400 hover:brightness-105 text-slate-950 text-sm font-bold shadow-[0_10px_30px_rgba(34,211,238,0.25)] transition-all"
               >
                 <MessageCircle className="w-4 h-4" />
                 <span>Request Free 24-Hr Concept</span>
@@ -223,16 +224,16 @@ export default function App() {
                 href={PROFILE.liveFlagshipUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 px-5 py-3.5 rounded-xl bg-white/[0.04] hover:bg-white/[0.09] border border-white/15 text-white text-sm font-semibold transition-all"
+                className="inline-flex items-center gap-2 px-5 py-3.5 rounded-xl bg-slate-900/80 hover:bg-slate-800 border border-slate-700 text-white text-sm font-semibold transition-all"
               >
-                <Globe className="w-4 h-4 text-[#A78BFA]" />
+                <Globe className="w-4 h-4 text-cyan-300" />
                 <span>Explore Live InstaTax.ai</span>
                 <ExternalLink className="w-3.5 h-3.5 text-slate-400" />
               </a>
             </div>
 
             {/* Proof Metrics Row */}
-            <div className="pt-6 grid grid-cols-3 gap-4 max-w-md border-t border-white/10">
+            <div className="pt-6 grid grid-cols-3 gap-4 max-w-md border-t border-slate-800">
               {[
                 ['38+', 'Live API Services'],
                 ['6', 'Built Calculators'],
@@ -246,14 +247,13 @@ export default function App() {
             </div>
           </div>
 
-          {/* Right Interactive 3D Geodesic Sculpture */}
+          {/* Right Interactive 3D Torus Knot Sculpture */}
           <div className="lg:col-span-5 relative flex items-center justify-center">
-            <div className="relative w-full max-w-[440px] aspect-square rounded-3xl bg-gradient-to-b from-white/[0.04] to-transparent border border-white/10 overflow-hidden shadow-[0_25px_70px_rgba(0,0,0,0.65)]">
+            <div className="relative w-full max-w-[440px] aspect-square rounded-3xl bg-gradient-to-b from-slate-900/80 to-[#04070F] border border-cyan-400/20 overflow-hidden shadow-[0_25px_70px_rgba(0,0,0,0.65)]">
               <HeroScene3D />
 
-              {/* Floating 3D Glass Telemetry Chips */}
-              <div className="animate-float-slow pointer-events-none absolute top-4 left-4 rounded-xl bg-[#0C0B16]/85 backdrop-blur-md border border-white/15 px-3 py-2 flex items-center gap-2">
-                <Cpu className="w-4 h-4 text-[#E8C67D]" />
+              <div className="animate-float-slow pointer-events-none absolute top-4 left-4 rounded-xl bg-[#080D1C]/85 backdrop-blur-md border border-cyan-400/20 px-3 py-2 flex items-center gap-2">
+                <Cpu className="w-4 h-4 text-cyan-300" />
                 <div className="leading-tight">
                   <span className="font-mono-code text-[10px] text-slate-400 block">STACK</span>
                   <span className="text-xs font-bold text-white">MERN + Atlas</span>
@@ -261,12 +261,12 @@ export default function App() {
               </div>
 
               <div
-                className="animate-float-slow pointer-events-none absolute bottom-4 right-4 rounded-xl bg-[#0C0B16]/85 backdrop-blur-md border border-[#7C5CFF]/40 px-3 py-2 flex items-center gap-2"
+                className="animate-float-slow pointer-events-none absolute bottom-4 right-4 rounded-xl bg-[#080D1C]/85 backdrop-blur-md border border-emerald-400/30 px-3 py-2 flex items-center gap-2"
                 style={{ animationDelay: '1.8s' }}
               >
-                <Sparkles className="w-4 h-4 text-[#A78BFA]" />
+                <Sparkles className="w-4 h-4 text-emerald-300" />
                 <div className="leading-tight">
-                  <span className="font-mono-code text-[10px] text-slate-400 block">INTERACTIVE</span>
+                  <span className="font-mono-code text-[10px] text-slate-400 block">3D TORUS KNOT</span>
                   <span className="text-xs font-bold text-white">Move Cursor to Orbit</span>
                 </div>
               </div>
@@ -275,15 +275,15 @@ export default function App() {
         </div>
       </section>
 
-      {/* LUXURY CAPABILITY MARQUEE */}
-      <div className="relative z-10 border-y border-white/10 bg-white/[0.02] py-4 overflow-hidden">
+      {/* CAPABILITY MARQUEE */}
+      <div className="relative z-10 border-y border-slate-800/80 bg-slate-900/40 py-4 overflow-hidden">
         <div className="marquee-track flex items-center gap-8">
           {[...MARQUEE_ITEMS, ...MARQUEE_ITEMS].map((item, idx) => (
             <div key={`${item}-${idx}`} className="flex items-center gap-8 shrink-0">
-              <span className="font-mono-code text-xs tracking-[0.22em] text-slate-300/80 font-medium">
+              <span className="font-mono-code text-xs tracking-[0.22em] text-slate-300 font-medium">
                 {item}
               </span>
-              <span className="w-1.5 h-1.5 rounded-full bg-[#E8C67D]/70" />
+              <span className="w-1.5 h-1.5 rounded-full bg-cyan-400/80" />
             </div>
           ))}
         </div>
@@ -293,7 +293,7 @@ export default function App() {
       <section id="work" className="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 py-24">
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-12">
           <div>
-            <span className="font-mono-code text-xs uppercase tracking-[0.2em] text-[#E8C67D] block mb-2">
+            <span className="font-mono-code text-xs uppercase tracking-[0.2em] text-cyan-300 block mb-2">
               01 // Flagship Production Work
             </span>
             <h2 className="text-3xl sm:text-4xl font-bold text-white tracking-tight">
@@ -304,7 +304,7 @@ export default function App() {
             href={PROFILE.liveFlagshipUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 text-xs font-semibold text-[#E8C67D] hover:underline shrink-0"
+            className="inline-flex items-center gap-2 text-xs font-semibold text-cyan-300 hover:underline shrink-0"
           >
             <span>https://insta-tax.vercel.app</span>
             <ExternalLink className="w-3.5 h-3.5" />
@@ -313,13 +313,12 @@ export default function App() {
 
         <TiltCard3D
           maxTilt={4}
-          glowColor="rgba(232, 198, 125, 0.16)"
-          className="rounded-3xl bg-gradient-to-br from-[#121022] via-[#0C0B17] to-[#080710] border border-white/12 p-6 sm:p-10 shadow-[0_30px_80px_rgba(0,0,0,0.6)]"
+          glowColor="rgba(34, 211, 238, 0.16)"
+          className="rounded-3xl bg-gradient-to-br from-[#0B1329] via-[#080E1E] to-[#050812] border border-cyan-400/20 p-6 sm:p-10 shadow-[0_30px_80px_rgba(0,0,0,0.6)]"
         >
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-            {/* Left Interactive Case Tabs */}
             <div className="lg:col-span-7 space-y-6">
-              <div className="inline-flex flex-wrap gap-1.5 p-1 rounded-xl bg-white/[0.04] border border-white/10">
+              <div className="inline-flex flex-wrap gap-1.5 p-1 rounded-xl bg-slate-900/90 border border-slate-800">
                 {[
                   ['overview', 'Overview'],
                   ['architecture', 'Architecture'],
@@ -331,7 +330,7 @@ export default function App() {
                     onClick={() => setCaseTab(key)}
                     className={`px-3.5 py-1.5 rounded-lg text-xs font-semibold transition-all cursor-pointer ${
                       caseTab === key
-                        ? 'bg-[#7C5CFF] text-white shadow-sm'
+                        ? 'bg-cyan-400 text-slate-950 font-bold shadow-sm'
                         : 'text-slate-400 hover:text-white'
                     }`}
                   >
@@ -342,13 +341,13 @@ export default function App() {
 
               <div>
                 <h3 className="text-2xl font-bold text-white">{activeCase.title}</h3>
-                <p className="text-sm text-slate-300/90 mt-2 leading-relaxed">{activeCase.body}</p>
+                <p className="text-sm text-slate-300 mt-2 leading-relaxed">{activeCase.body}</p>
               </div>
 
               <ul className="space-y-2.5">
                 {activeCase.bullets.map((b) => (
                   <li key={b} className="flex items-start gap-2.5 text-sm text-slate-200">
-                    <CheckCircle2 className="w-4 h-4 text-[#E8C67D] shrink-0 mt-0.5" />
+                    <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" />
                     <span className="text-xs sm:text-sm text-slate-300">{b}</span>
                   </li>
                 ))}
@@ -359,7 +358,7 @@ export default function App() {
                   href={PROFILE.liveFlagshipUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-white text-[#090812] hover:bg-[#E8C67D] text-xs sm:text-sm font-bold transition-colors"
+                  className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-gradient-to-r from-cyan-400 to-emerald-400 text-slate-950 hover:brightness-105 text-xs sm:text-sm font-bold transition-all"
                 >
                   <span>Launch Live App</span>
                   <ArrowUpRight className="w-4 h-4" />
@@ -368,7 +367,7 @@ export default function App() {
                   href={PROFILE.liveFlagshipRepo}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-white/[0.05] hover:bg-white/[0.1] border border-white/15 text-slate-200 text-xs sm:text-sm font-semibold transition-colors"
+                  className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-slate-900 hover:bg-slate-800 border border-slate-700 text-slate-200 text-xs sm:text-sm font-semibold transition-colors"
                 >
                   <Github className="w-4 h-4" />
                   <span>GitHub Source</span>
@@ -376,31 +375,30 @@ export default function App() {
               </div>
             </div>
 
-            {/* Right Sleek Obsidian Browser Preview Card */}
             <div className="lg:col-span-5 space-y-4">
-              <div className="rounded-2xl bg-[#07060E] border border-white/12 overflow-hidden shadow-2xl">
-                <div className="px-4 py-2.5 bg-white/[0.03] border-b border-white/10 flex items-center justify-between">
+              <div className="rounded-2xl bg-[#04070F] border border-slate-800 overflow-hidden shadow-2xl">
+                <div className="px-4 py-2.5 bg-slate-900/70 border-b border-slate-800 flex items-center justify-between">
                   <div className="flex items-center gap-1.5">
                     <span className="w-2.5 h-2.5 rounded-full bg-rose-500/80" />
                     <span className="w-2.5 h-2.5 rounded-full bg-amber-400/80" />
                     <span className="w-2.5 h-2.5 rounded-full bg-emerald-400/80" />
                   </div>
-                  <span className="font-mono-code text-[10px] text-slate-400">
+                  <span className="font-mono-code text-[10px] text-cyan-300">
                     insta-tax.vercel.app
                   </span>
                 </div>
                 <div className="p-5 grid grid-cols-2 gap-3">
                   {[
-                    { icon: Layers, val: '38', lbl: 'Dynamic Services', accent: 'text-[#A78BFA]' },
-                    { icon: Zap, val: '6 Tools', lbl: 'GST / ITR / Stamp', accent: 'text-[#E8C67D]' },
-                    { icon: Database, val: 'Atlas', lbl: 'MongoDB Cloud', accent: 'text-emerald-400' },
-                    { icon: ShieldCheck, val: 'Live', lbl: 'Render + Vercel', accent: 'text-sky-400' },
+                    { icon: Layers, val: '38', lbl: 'Dynamic Services', accent: 'text-cyan-300' },
+                    { icon: Zap, val: '6 Tools', lbl: 'GST / ITR / Stamp', accent: 'text-emerald-300' },
+                    { icon: Database, val: 'Atlas', lbl: 'MongoDB Cloud', accent: 'text-sky-300' },
+                    { icon: ShieldCheck, val: 'Live', lbl: 'Render + Vercel', accent: 'text-teal-300' },
                   ].map((m) => {
                     const Icon = m.icon;
                     return (
                       <div
                         key={m.lbl}
-                        className="rounded-xl bg-white/[0.03] border border-white/10 p-4 flex flex-col gap-1.5"
+                        className="rounded-xl bg-slate-900/70 border border-slate-800 p-4 flex flex-col gap-1.5"
                       >
                         <Icon className={`w-4 h-4 ${m.accent}`} />
                         <span className="font-display text-xl font-bold text-white">{m.val}</span>
@@ -415,10 +413,25 @@ export default function App() {
         </TiltCard3D>
       </section>
 
+      {/* UNIQUE 3D ANIMATION #2: HOLOGRAPHIC 3D PARTICLE WAVE TERRAIN */}
+      <section className="relative z-10 border-y border-slate-800/80 bg-[#04070F] overflow-hidden">
+        <div className="h-[220px] sm:h-[260px] w-full relative">
+          <WaveGrid3D />
+          <div className="pointer-events-none absolute inset-0 flex flex-col items-center justify-center text-center px-4">
+            <span className="font-mono-code text-[11px] uppercase tracking-[0.25em] text-cyan-300 mb-2">
+              REAL-TIME 3D TERRAIN ENGINE
+            </span>
+            <h2 className="text-2xl sm:text-3xl font-bold text-white tracking-tight">
+              Built to Look Expensive. Engineered to Convert.
+            </h2>
+          </div>
+        </div>
+      </section>
+
       {/* 3D TILT INVESTMENT PACKAGES */}
-      <section id="pricing" className="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 py-20">
+      <section id="pricing" className="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 py-24">
         <div className="max-w-2xl mb-12">
-          <span className="font-mono-code text-xs uppercase tracking-[0.2em] text-[#E8C67D] block mb-2">
+          <span className="font-mono-code text-xs uppercase tracking-[0.2em] text-cyan-300 block mb-2">
             02 // Transparent Investment
           </span>
           <h2 className="text-3xl sm:text-4xl font-bold text-white tracking-tight">
@@ -436,21 +449,21 @@ export default function App() {
             <TiltCard3D
               key={pkg.name}
               maxTilt={6}
-              glowColor={pkg.popular ? 'rgba(232, 198, 125, 0.22)' : 'rgba(124, 92, 255, 0.2)'}
+              glowColor={pkg.popular ? 'rgba(34, 211, 238, 0.24)' : 'rgba(52, 211, 153, 0.16)'}
               className={`rounded-2xl p-6 sm:p-7 flex flex-col justify-between border ${
                 pkg.popular
-                  ? 'bg-gradient-to-b from-[#1B1536] via-[#110E22] to-[#0B0A14] border-[#E8C67D]/50 shadow-[0_20px_60px_rgba(124,92,255,0.2)]'
-                  : 'bg-[#0C0B16]/90 border-white/10'
+                  ? 'bg-gradient-to-b from-[#0C1A33] via-[#091224] to-[#060B16] border-cyan-400/50 shadow-[0_20px_60px_rgba(34,211,238,0.14)]'
+                  : 'bg-[#080D1C] border-slate-800'
               }`}
             >
               <div className="flex flex-col h-full justify-between">
                 <div>
                   <div className="flex items-center justify-between gap-2 mb-3">
-                    <span className="font-mono-code text-[10px] tracking-[0.18em] text-[#E8C67D]">
+                    <span className="font-mono-code text-[10px] tracking-[0.18em] text-cyan-300">
                       {pkg.tier}
                     </span>
                     {pkg.popular && (
-                      <span className="px-2.5 py-0.5 rounded-full bg-[#E8C67D] text-[#090812] text-[10px] font-extrabold uppercase">
+                      <span className="px-2.5 py-0.5 rounded-full bg-gradient-to-r from-cyan-400 to-emerald-400 text-slate-950 text-[10px] font-extrabold uppercase">
                         Recommended
                       </span>
                     )}
@@ -466,7 +479,7 @@ export default function App() {
                   <ul className="space-y-2.5 text-xs sm:text-sm text-slate-300">
                     {pkg.features.map((f) => (
                       <li key={f} className="flex items-start gap-2.5">
-                        <CheckCircle2 className="w-4 h-4 text-[#E8C67D] shrink-0 mt-0.5" />
+                        <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" />
                         <span>{f}</span>
                       </li>
                     ))}
@@ -480,8 +493,8 @@ export default function App() {
                   }
                   className={`mt-8 w-full py-3 rounded-xl text-center text-xs sm:text-sm font-bold transition-all block ${
                     pkg.popular
-                      ? 'bg-gradient-to-r from-[#E8C67D] to-[#D4A653] text-[#090812] hover:brightness-105'
-                      : 'bg-white/[0.06] hover:bg-white/[0.12] border border-white/15 text-white'
+                      ? 'bg-gradient-to-r from-cyan-400 to-emerald-400 text-slate-950 hover:brightness-105'
+                      : 'bg-slate-900 hover:bg-slate-800 border border-slate-700 text-white'
                   }`}
                 >
                   Select {pkg.name.split(' ')[0]}
@@ -493,10 +506,10 @@ export default function App() {
       </section>
 
       {/* STUDIO DELIVERY PROCESS */}
-      <section id="process" className="relative z-10 border-y border-white/10 bg-white/[0.015] py-20">
+      <section id="process" className="relative z-10 border-y border-slate-800/80 bg-slate-900/30 py-20">
         <div className="max-w-6xl mx-auto px-4 sm:px-6">
           <div className="max-w-2xl mb-12">
-            <span className="font-mono-code text-xs uppercase tracking-[0.2em] text-[#E8C67D] block mb-2">
+            <span className="font-mono-code text-xs uppercase tracking-[0.2em] text-cyan-300 block mb-2">
               03 // Execution Protocol
             </span>
             <h2 className="text-3xl sm:text-4xl font-bold text-white tracking-tight">
@@ -514,9 +527,10 @@ export default function App() {
               <TiltCard3D
                 key={num}
                 maxTilt={5}
-                className="rounded-2xl bg-[#0C0B16] border border-white/10 p-6"
+                glowColor="rgba(34, 211, 238, 0.16)"
+                className="rounded-2xl bg-[#080D1C] border border-slate-800 p-6"
               >
-                <span className="font-mono-code text-xs font-bold text-[#E8C67D]">{num}</span>
+                <span className="font-mono-code text-xs font-bold text-cyan-300">{num}</span>
                 <h3 className="text-base font-bold text-white mt-2">{title}</h3>
                 <p className="text-xs text-slate-400 mt-2 leading-relaxed">{desc}</p>
               </TiltCard3D>
@@ -529,7 +543,7 @@ export default function App() {
       <section id="contact" className="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 py-24">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
           <div className="lg:col-span-5 space-y-5">
-            <span className="font-mono-code text-xs uppercase tracking-[0.2em] text-[#E8C67D] block">
+            <span className="font-mono-code text-xs uppercase tracking-[0.2em] text-cyan-300 block">
               04 // Direct Concierge
             </span>
             <h2 className="text-3xl sm:text-4xl font-bold text-white tracking-tight">
@@ -543,34 +557,34 @@ export default function App() {
             <div className="space-y-3 pt-3 text-sm">
               <a
                 href={`tel:+${PROFILE.whatsappNumber}`}
-                className="flex items-center gap-3 p-3 rounded-xl bg-white/[0.03] border border-white/10 hover:border-[#E8C67D]/50 text-slate-200 transition-colors"
+                className="flex items-center gap-3 p-3 rounded-xl bg-slate-900/70 border border-slate-800 hover:border-cyan-400/50 text-slate-200 transition-colors"
               >
-                <Phone className="w-4 h-4 text-[#E8C67D]" />
+                <Phone className="w-4 h-4 text-cyan-300" />
                 <span>{PROFILE.phoneDisplay} (Call / WhatsApp)</span>
               </a>
               <a
                 href={`mailto:${PROFILE.email}`}
-                className="flex items-center gap-3 p-3 rounded-xl bg-white/[0.03] border border-white/10 hover:border-[#E8C67D]/50 text-slate-200 transition-colors"
+                className="flex items-center gap-3 p-3 rounded-xl bg-slate-900/70 border border-slate-800 hover:border-cyan-400/50 text-slate-200 transition-colors"
               >
-                <Mail className="w-4 h-4 text-[#E8C67D]" />
+                <Mail className="w-4 h-4 text-cyan-300" />
                 <span>{PROFILE.email}</span>
               </a>
               <a
                 href={PROFILE.linkedinUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex items-center gap-3 p-3 rounded-xl bg-white/[0.03] border border-white/10 hover:border-[#E8C67D]/50 text-slate-200 transition-colors"
+                className="flex items-center gap-3 p-3 rounded-xl bg-slate-900/70 border border-slate-800 hover:border-cyan-400/50 text-slate-200 transition-colors"
               >
-                <Linkedin className="w-4 h-4 text-[#E8C67D]" />
+                <Linkedin className="w-4 h-4 text-cyan-300" />
                 <span>LinkedIn · {PROFILE.name}</span>
               </a>
               <a
                 href={PROFILE.githubUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex items-center gap-3 p-3 rounded-xl bg-white/[0.03] border border-white/10 hover:border-[#E8C67D]/50 text-slate-200 transition-colors"
+                className="flex items-center gap-3 p-3 rounded-xl bg-slate-900/70 border border-slate-800 hover:border-cyan-400/50 text-slate-200 transition-colors"
               >
-                <Github className="w-4 h-4 text-[#E8C67D]" />
+                <Github className="w-4 h-4 text-cyan-300" />
                 <span>github.com/hira8969</span>
               </a>
             </div>
@@ -578,7 +592,7 @@ export default function App() {
 
           <form
             onSubmit={handleWhatsAppSubmit}
-            className="lg:col-span-7 rounded-3xl bg-[#0C0B16] border border-white/12 p-6 sm:p-8 space-y-5 shadow-[0_25px_70px_rgba(0,0,0,0.5)]"
+            className="lg:col-span-7 rounded-3xl bg-[#080D1C] border border-cyan-400/15 p-6 sm:p-8 space-y-5 shadow-[0_25px_70px_rgba(0,0,0,0.5)]"
           >
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
               <div>
@@ -591,7 +605,7 @@ export default function App() {
                   value={form.name}
                   onChange={(e) => setForm((f) => ({ ...f, name: e.target.value }))}
                   placeholder="e.g., Rahul Verma"
-                  className="w-full px-4 py-3 rounded-xl bg-[#06060B] border border-white/15 text-sm text-white placeholder:text-slate-500 focus:outline-none focus:border-[#E8C67D]"
+                  className="w-full px-4 py-3 rounded-xl bg-[#04070F] border border-slate-700 text-sm text-white placeholder:text-slate-500 focus:outline-none focus:border-cyan-400"
                 />
               </div>
               <div>
@@ -603,7 +617,7 @@ export default function App() {
                   value={form.business}
                   onChange={(e) => setForm((f) => ({ ...f, business: e.target.value }))}
                   placeholder="e.g., Verma & Associates CA"
-                  className="w-full px-4 py-3 rounded-xl bg-[#06060B] border border-white/15 text-sm text-white placeholder:text-slate-500 focus:outline-none focus:border-[#E8C67D]"
+                  className="w-full px-4 py-3 rounded-xl bg-[#04070F] border border-slate-700 text-sm text-white placeholder:text-slate-500 focus:outline-none focus:border-cyan-400"
                 />
               </div>
             </div>
@@ -615,7 +629,7 @@ export default function App() {
               <select
                 value={form.packageName}
                 onChange={(e) => setForm((f) => ({ ...f, packageName: e.target.value }))}
-                className="w-full px-4 py-3 rounded-xl bg-[#06060B] border border-white/15 text-sm text-white focus:outline-none focus:border-[#E8C67D]"
+                className="w-full px-4 py-3 rounded-xl bg-[#04070F] border border-slate-700 text-sm text-white focus:outline-none focus:border-cyan-400"
               >
                 <option>Starter Business Website (₹12,000)</option>
                 <option>Growth Firm Platform (₹25,000)</option>
@@ -633,13 +647,13 @@ export default function App() {
                 value={form.details}
                 onChange={(e) => setForm((f) => ({ ...f, details: e.target.value }))}
                 placeholder="Share your website goals, reference links, or timeline..."
-                className="w-full px-4 py-3 rounded-xl bg-[#06060B] border border-white/15 text-sm text-white placeholder:text-slate-500 focus:outline-none focus:border-[#E8C67D]"
+                className="w-full px-4 py-3 rounded-xl bg-[#04070F] border border-slate-700 text-sm text-white placeholder:text-slate-500 focus:outline-none focus:border-cyan-400"
               />
             </div>
 
             <button
               type="submit"
-              className="w-full inline-flex items-center justify-center gap-2 py-3.5 rounded-xl bg-gradient-to-r from-[#E8C67D] to-[#D4A653] hover:brightness-105 text-[#090812] text-sm font-bold shadow-lg shadow-[#E8C67D]/15 transition-all cursor-pointer"
+              className="w-full inline-flex items-center justify-center gap-2 py-3.5 rounded-xl bg-gradient-to-r from-cyan-400 to-emerald-400 hover:brightness-105 text-slate-950 text-sm font-bold shadow-lg shadow-cyan-500/20 transition-all cursor-pointer"
             >
               <Send className="w-4 h-4" />
               <span>Send Brief on WhatsApp</span>
@@ -649,14 +663,14 @@ export default function App() {
       </section>
 
       {/* Footer */}
-      <footer className="relative z-10 border-t border-white/10 py-8 text-xs text-slate-500">
+      <footer className="relative z-10 border-t border-slate-800/80 py-8 text-xs text-slate-500">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-3">
           <span className="inline-flex items-center gap-2 text-slate-300">
-            <Code2 className="w-4 h-4 text-[#E8C67D]" />
+            <Code2 className="w-4 h-4 text-cyan-300" />
             <span>Engineered by {PROFILE.name} · Full-Stack MERN Architect</span>
           </span>
           <span className="inline-flex items-center gap-1.5 font-mono-code text-[11px]">
-            <Rocket className="w-3.5 h-3.5 text-[#A78BFA]" />
+            <Rocket className="w-3.5 h-3.5 text-emerald-400" />
             <span>OPEN FOR SELECT 2026 PROJECTS</span>
           </span>
         </div>

@@ -4,8 +4,8 @@
   html {
     font-family: "Inter", system-ui, -apple-system, sans-serif;
     scroll-behavior: smooth;
-    background-color: #06060b;
-    color: #f1f5f9;
+    background-color: #04070f;
+    color: #f8fafc;
   }
 
   h1, h2, h3, .font-display {
@@ -17,15 +17,13 @@
   }
 }
 
-/* Subtle architectural grid background */
+/* Crisp architectural dot-grid */
 .luxury-grid {
-  background-image:
-    linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
-  background-size: 64px 64px;
+  background-image: radial-gradient(rgba(148, 163, 184, 0.14) 1px, transparent 1px);
+  background-size: 32px 32px;
 }
 
-/* Animated luxury gradient text */
+/* Cohesive Ice-White -> Electric Cyan -> Emerald gradient headline */
 @keyframes shimmerText {
   0% {
     background-position: 0% 50%;
@@ -39,29 +37,27 @@
 }
 
 .text-luxury-gradient {
-  background: linear-gradient(120deg, #ffffff 0%, #e8c67d 38%, #a78bfa 70%, #ffffff 100%);
+  background: linear-gradient(115deg, #f8fafc 0%, #38bdf8 35%, #34d399 70%, #f8fafc 100%);
   background-size: 220% auto;
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
-  animation: shimmerText 7s ease-in-out infinite;
+  animation: shimmerText 6s ease-in-out infinite;
 }
 
-/* Floating orbital badge */
 @keyframes floatSlow {
   0%, 100% {
-    transform: translateY(0px) translateZ(20px);
+    transform: translateY(0px);
   }
   50% {
-    transform: translateY(-8px) translateZ(20px);
+    transform: translateY(-7px);
   }
 }
 
 .animate-float-slow {
-  animation: floatSlow 5.5s ease-in-out infinite;
+  animation: floatSlow 5s ease-in-out infinite;
 }
 
-/* Infinite marquee */
 @keyframes marqueeScroll {
   0% {
     transform: translateX(0);
@@ -74,33 +70,31 @@
 .marquee-track {
   display: flex;
   width: max-content;
-  animation: marqueeScroll 28s linear infinite;
+  animation: marqueeScroll 26s linear infinite;
 }
 
 .marquee-track:hover {
   animation-play-state: paused;
 }
 
-/* 3D Tilt card container */
 .tilt-3d {
   transform-style: preserve-3d;
   transition: transform 220ms cubic-bezier(0.22, 1, 0.36, 1), border-color 220ms ease, box-shadow 220ms ease;
   will-change: transform;
 }
 
-/* Subtle luxury scrollbar */
 ::-webkit-scrollbar {
   width: 7px;
 }
 ::-webkit-scrollbar-track {
-  background: #06060b;
+  background: #04070f;
 }
 ::-webkit-scrollbar-thumb {
-  background: #27233f;
+  background: #1e293b;
   border-radius: 9999px;
 }
 ::-webkit-scrollbar-thumb:hover {
-  background: #7c5cff;
+  background: #22d3ee;
 }
 
 @media (prefers-reduced-motion: reduce) {
