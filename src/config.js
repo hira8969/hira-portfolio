@@ -9,8 +9,6 @@ export const PROFILE = {
   altEmail: 'hk2493200@gmail.com',
   phoneDisplay: '+91 79708 36127',
   whatsappNumber: '917970836127',
-  githubUrl: 'https://github.com/hira8969',
   linkedinUrl: 'https://www.linkedin.com/in/hira-lal-kumar-530368330/',
   liveFlagshipUrl: 'https://insta-tax.vercel.app',
-  liveFlagshipRepo: 'https://github.com/hira8969/InstaTax',
 };

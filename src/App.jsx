@@ -5,7 +5,6 @@ import {
   Code2,
   Database,
   ExternalLink,
-  Github,
   Globe,
   Layers,
   Linkedin,
@@ -228,13 +227,11 @@ export default function App() {
                   <ExternalLink className="w-4 h-4" />
                 </a>
                 <a
-                  href={PROFILE.liveFlagshipRepo}
-                  target="_blank"
-                  rel="noopener noreferrer"
+                  href="#contact"
                   className="inline-flex items-center gap-2 px-4 py-2.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-200 text-xs sm:text-sm font-semibold"
                 >
-                  <Github className="w-4 h-4" />
-                  <span>View Source Code</span>
+                  <MessageCircle className="w-4 h-4" />
+                  <span>Request Similar Platform</span>
                 </a>
               </div>
             </div>
@@ -393,15 +390,6 @@ export default function App() {
               >
                 <Linkedin className="w-4 h-4 text-violet-400" />
                 <span>LinkedIn · Hira Lal Kumar</span>
-              </a>
-              <a
-                href={PROFILE.githubUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="flex items-center gap-2.5 hover:text-white transition-colors"
-              >
-                <Github className="w-4 h-4 text-violet-400" />
-                <span>github.com/hira8969</span>
               </a>
             </div>
           </div>
